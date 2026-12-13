@@ -89,7 +89,7 @@ pip install -r requirements.txt
 
 ## Data Availability
 
-- **NCBI BioProject / SRA**: `PRJNA_TBD` (45 matched rumen metagenomes [DNBSEQ-T7, 2 × 150 bp] and 45 matched liver RNA-seq libraries [Illumina NovaSeq X Plus, 2 × 150 bp]; accession to be updated upon release).
+- **NCBI BioProject / SRA**: `PRJNA1577769` (45 matched rumen metagenomes [DNBSEQ-T7, 2 × 150 bp] and 45 matched liver RNA-seq libraries [Illumina NovaSeq X Plus, 2 × 150 bp]; accession to be updated upon release).
 - **National Genomics Data Center (NGDC)**: Metagenomic data under `PRJCA071744`; liver transcriptomic data under `PRJCA071746`.
 - **Sample Metadata**: Provided in [`metadata/sample_metadata.csv`](metadata/sample_metadata.csv).
 
